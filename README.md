@@ -83,7 +83,7 @@ The components, in the `pros` category:
 
 - **Rich text** fields (FAQ answers, section bodies, `descriptor`, `applyPage`, `sendPage`) hold Markdown: a link is `[words](href)`, and paragraphs are separated by a blank line.
 - **Longer texts** may also hold lists (`- item` or `1. item` on their own lines, with a blank line before and after) and bold words (`**words**`, or `**[words](href)**` for a bold link): a feature page's `intro`, every `pros.page-section` body, the text of a How it works step, and "What your professional can see" on How your clients connect.
-- **Links** also work in the key facts' values, in the titles and texts of "What you can do" and of the trainers' and dietitians' cards, and in the "can" and "cannot" lists.
+- **Links** also work in Home's "How a meal gets logged" text, in the key facts' values, in the titles and texts of "What you can do" and of the trainers' and dietitians' cards, and in the "can" and "cannot" lists.
 - **Alt text** is set per use on `pros.image`, not on the media library file. An empty alt marks the image decorative (the logo).
 - **`storeBadges`** on a step or an FAQ item shows the store badges with it (default off). **`structuredData`** on an FAQ item puts it in the page's FAQPage structured data (default on).
 - **`campaign`** on an Apply button, and **`closingCampaign`** for a page's closing Apply button, is the `utm_campaign` the Apply link carries.
