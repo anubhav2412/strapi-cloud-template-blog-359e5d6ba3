@@ -46,20 +46,22 @@ The copy and images of the Caltrac AI for Professionals site (affiliate.caltrac.
 
 ### Content model
 
-Ten single types, each with draft and publish. The site reads the published version. Each type maps to one fixed page, whose path is in the site's code.
+Ten single types and one collection type, each with draft and publish. The site reads the published version. Each single type maps to one fixed page, whose path is in the site's code.
 
 | Single type | Page | Holds |
 | --- | --- | --- |
-| `pros-site` | every page | Names, emails and URLs; the Apply link's UTM source and medium; the wordmark and its qualifier ("for Professionals"); the logo; the header and footer links; the store badges; the Organization contact type; the key facts; the shared sections (focus, client control, four steps, scope); the proof screenshots and video; the closing block; and the two sentences that live once (`hipaaClause`, `accessWording`) |
-| `pros-home` | `/` | SEO, hero, what you can do, who it's for, how a meal gets logged, common questions |
-| `pros-how-it-works` | `/how-it-works` | SEO, intro, the steps, what a professional can and cannot do, how clients connect |
+| `pros-site` | every page | Names, emails and URLs; the Apply link's UTM source and medium; the wordmark and its qualifier ("for Professionals"); the logo; the header and footer links, with the Features menu (`featuresLabel`, `features`); the store badges; the Organization contact type; the key facts; the shared sections (focus, client control, four steps, scope); the proof screenshots and video; the closing block; and the two sentences that live once (`hipaaClause`, `accessWording`) |
+| `pros-home` | `/` | SEO, hero, what you can do (with an optional line above and below the list), the optional workspace and comments sections, who it's for, how a meal gets logged, common questions |
+| `pros-how-it-works` | `/how-it-works` | SEO, intro, the steps, the optional setup sections shown before the last step, what a professional can and cannot do, how clients connect |
 | `pros-faq` | `/faq` | SEO, the FAQ sections |
 | `pros-for-personal-trainers` | `/for-personal-trainers` | SEO, hero, benefits, getting clients, a week, FAQ |
 | `pros-for-dietitians` | `/for-dietitians` | SEO, hero, fits, review, estimates and their screenshot, privacy, FAQ |
 | `pros-for-nutritionists` | `/for-nutritionists` | SEO, hero, time saved, conversations, FAQ |
-| `pros-how-your-clients-connect` | `/how-your-clients-connect` | SEO, the page's sections, steps, FAQ, the install heading |
+| `pros-how-your-clients-connect` | `/how-your-clients-connect` | SEO, the page's sections (with the optional "What stays with you" and plan sections), steps, FAQ, the install heading |
 | `pros-login` | `/login` | SEO and the copy around the sign-in card |
 | `pros-blog-landing` | `/blog` | SEO, the coming-soon line, Apply button, mascot |
+
+The collection type `pros-page` holds the feature pages, one entry each: SEO, share picture, opening text and picture, two buttons, the sections, the questions, a line of links and the closing block. The entry's `slug` is the page's address, and the site asks only for the four it knows: `workout-builder-for-personal-trainers`, `meal-planning-software-for-dietitians`, `client-progress-tracker` and `client-app`. An entry with another slug shows nowhere; a fifth page needs a change in the site's code. Do not change a published entry's `slug`. An entry that is unpublished or fails a check falls back alone, to the site's stored copy of that page, while a fault in a single type sends the whole site to its stored copy.
 
 The components, in the `pros` category:
 
@@ -73,12 +75,15 @@ The components, in the `pros` category:
 | `pros.step`, `pros.step-list` | A step's optional heading and its text; a list of steps with an optional heading |
 | `pros.faq-item`, `pros.faq-list` | A question and its answer; a heading with its questions |
 | `pros.section` | Optional heading, a body, optional link |
+| `pros.page-section` | A heading, a body and optional images; its body may hold lists and bold words |
 | `pros.image` | An image with its alt text and optional caption for this one use |
 | `pros.key-fact` | A label and a value |
 | `pros.store-badge` | An App Store or Google Play badge: image, alt, size, listing and badge URLs |
 | `pros.proof-video` | Video, poster, captions file and labels; empty until a video exists |
 
 - **Rich text** fields (FAQ answers, section bodies, `descriptor`, `applyPage`, `sendPage`) hold Markdown: a link is `[words](href)`, and paragraphs are separated by a blank line.
+- **Longer texts** may also hold lists (`- item` or `1. item` on their own lines, with a blank line before and after) and bold words (`**words**`, or `**[words](href)**` for a bold link): a feature page's `intro`, every `pros.page-section` body, the text of a How it works step, and "What your professional can see" on How your clients connect.
+- **Links** also work in Home's "How a meal gets logged" text, in the key facts' values, in the titles and texts of "What you can do" and of the trainers' and dietitians' cards, and in the "can" and "cannot" lists.
 - **Alt text** is set per use on `pros.image`, not on the media library file. An empty alt marks the image decorative (the logo).
 - **`storeBadges`** on a step or an FAQ item shows the store badges with it (default off). **`structuredData`** on an FAQ item puts it in the page's FAQPage structured data (default on).
 - **`campaign`** on an Apply button, and **`closingCampaign`** for a page's closing Apply button, is the `utm_campaign` the Apply link carries.
@@ -89,7 +94,7 @@ Three sentences are stored once and used in several places. A text that uses one
 
 | Token | Field | Used in |
 | --- | --- | --- |
-| `{{accessWording}}` | `pros-site.accessWording` | the "What you see" key fact, the client control section, two FAQ answers ("What can I see about my clients?", "What does access cover?") and Home's first "What you can do" item |
+| `{{accessWording}}` | `pros-site.accessWording` | the "What you see" key fact, the client control section, two FAQ answers ("What can I see about my clients?", "What does access cover?") and, until the text of December 2026 is published, Home's first "What you can do" item |
 | `{{hipaaClause}}` | `pros-site.hipaaClause` | the FAQ's and the dietitians' "Is Caltrac HIPAA compliant?" answers and the dietitians' privacy section |
 | `{{focus}}` | `pros-site.focus.body` | the FAQ answer to "What does Caltrac AI for Professionals focus on?" |
 
@@ -211,8 +216,9 @@ npm run seed:pros
 - The blog's items follow the same rules, under their own keys in the same record:
   - `blog-category`: the category Professionals (`slug` professionals, `site` professionals), from `data/pros/blog-category.json`.
   - `blog-sample`: the article **Sample article — do not publish** (`slug` sample-article-do-not-publish, `site` professionals), from `data/pros/blog-sample.json`. It is created as a **draft only** and is never published. It goes in the Professionals category when a professionals category with that slug exists.
+- The feature pages (`page-<slug>`, from `data/pros/page-<slug>.json`) and the guide **How to give feedback on a client's food log** (`blog-food-log-feedback`) follow the same rules. Each is created as a **draft**, for an editor to publish. The guide's author is Caltrac Team when that author exists. Set its **Published date** before publishing it.
 
-  Each counts as present when a category or article with its slug exists. Both can be seeded again locally, for example `npm run seed:pros -- --reseed blog-sample`.
+  Each counts as present when a category, article or page with its slug exists. Any of them can be seeded again locally, for example `npm run seed:pros -- --reseed blog-sample`.
 - A run holds a lock until it ends, so two runs at once cannot both create a type: on Postgres (Strapi Cloud) the second run waits; on SQLite it waits up to 5 seconds, then fails without writing anything. MySQL takes no lock.
 - Media fields in the JSON, including those in an article's blocks, hold an image's file name from `data/pros/manifest.json`. A media library file with that name and byte size is reused. Otherwise the image is uploaded from `data/pros/uploads/`, byte for byte, after its sha256 is checked against the manifest. The sample article uses only the pros images, which the pros seed has already uploaded.
 - The text keeps the `{{accessWording}}`, `{{hipaaClause}}` and `{{focus}}` tokens.
@@ -227,7 +233,7 @@ npm run seed:pros
 
 ### `data/pros` is the day-one seed
 
-`data/pros/` holds the content the pros types were seeded with on day one, taken from the affiliate site's copy at that time, and the blog's category and sample article. It seeded each one once. It is not regenerated, and it is not edited.
+`data/pros/` holds the content the pros types were seeded with on day one, taken from the affiliate site's copy at that time, the blog's category and sample article, and the first text of the feature pages and of one guide. It seeded each one once. It is not regenerated, and it is not edited.
 
 Once the site is live, the published content in this Strapi is the source of truth: content changes are made in the admin. The affiliate site keeps a committed fallback snapshot of that published content. It is refreshed with `npm run pros:snapshot` in the Caltrac-affiliate repo, run with `STRAPI_API_URL` and a read-only `STRAPI_PROS_TOKEN`.
 
@@ -236,7 +242,7 @@ Once the site is live, the published content in this Strapi is the source of tru
 The site reads the pros types with a read-only token. It is created in the admin and kept in the site's environment, never in this repo:
 
 - Settings → API Tokens → Create new API Token, token type **Custom**.
-- Permissions: `find` on each `pros-*` single type (single types have no `findOne`); for the blog, `find` and `findOne` on Article, Category and Author; and under Upload, `find` and `findOne`.
+- Permissions: `find` on each `pros-*` single type (single types have no `findOne`) and `find` on Pros-page; for the blog, `find` and `findOne` on Article, Category and Author; and under Upload, `find` and `findOne`.
 - The Public role is unchanged, so the pros types are not readable without the token.
 - `find` also returns a type's draft when a request asks for `status=draft`. Without it, the response is the published version.
 - Drafts need an API token. Without a token, every content type's `find` and `findOne` serve the published version only: a `status` other than `published` (`?status=draft`, for example) gets a 403. The policy is `src/policies/published-only-without-token.js`, and `src/pros-blog/read-routes.js` puts it on every route at start-up. The Public role is unchanged, and requests with a token, the sites' and the backend's, are unchanged.

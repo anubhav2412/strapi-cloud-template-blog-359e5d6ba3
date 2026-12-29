@@ -1,0 +1,69 @@
+{
+  "title": "How to give feedback on a client's food log",
+  "slug": "food-log-feedback",
+  "site": "professionals",
+  "description": "A short method for commenting on a client's meals: what to pick, what to say, how to use the reply, and how often to check in between sessions.",
+  "cover": "meal-comment-and-client-reply.webp",
+  "seo": {
+    "metaTitle": "How to Give Feedback on a Client's Food Log | Caltrac AI",
+    "metaDescription": "A short method for commenting on a client's meals: what to pick, what to say, how to use the reply, and how often to check in between sessions.",
+    "shareImage": "food-log-feedback-share.png"
+  },
+  "blocks": [
+    {
+      "__component": "blog.takeaways",
+      "title": "Key takeaways",
+      "items": [
+        {
+          "text": "Comment on a few meals, not all of them."
+        },
+        {
+          "text": "Keep each comment short, specific and about that meal."
+        },
+        {
+          "text": "Ask one question that the client can answer in a line."
+        },
+        {
+          "text": "Read the replies before the next session and start from them."
+        },
+        {
+          "text": "Look for patterns over weeks. Do not argue about one number."
+        }
+      ]
+    },
+    {
+      "__component": "shared.rich-text",
+      "body": "A client who logs their meals has done the hard part. What you do with the log decides whether they [keep going](https://affiliate.caltrac.ai/blog/clients-stopped-logging-meals). This guide gives a simple way to comment on a client's meals between sessions or appointments, using the comments and the inbox in Caltrac AI for Professionals.\n\n## Why comment on a single meal\n\nA comment on a meal sits next to the thing it is about. Your client does not have to remember which Tuesday you mean. They see the meal, your note, and can answer right there.\n\nIt also fits how experienced professionals read a food log. In a 2024 study, 18 registered dietitians and dietitian interns in the United States each reviewed a week of food photos. They used the photos mainly to understand eating patterns over time, variety, the setting of a meal and portion sizes, and not to work out calories or nutrients from one picture (Chung et al., PLOS Digital Health, 2024).\n\nSo the single meal is your way in. The pattern is the point."
+    },
+    {
+      "__component": "blog.image",
+      "image": "meal-comment-and-client-reply.webp",
+      "alt": "A sample meal with a professional's comment and the client's reply below it",
+      "layout": "inline"
+    },
+    {
+      "__component": "shared.rich-text",
+      "body": "## Pick a few meals, not all of them\n\nYou do not need to comment on everything. Twelve notes in a day are hard to take in.\n\nChoose two or three meals in a week:\n\n- **One that went well.** Say what was good about it, so the client can repeat it.\n- **One that shows a pattern.** A skipped breakfast that comes back, or a late dinner after training.\n- **One you have a question about.** Something you cannot judge from the log alone.\n\n## What to write: short, specific, about the meal\n\nA useful comment has three parts, and fits in two or three sentences.\n\n1. **What you noticed.** \"This lunch has a good amount of protein.\"\n2. **Why it matters for their goal.** \"That is what keeps you going until dinner on training days.\"\n3. **One question or one small next step.** \"Could you do the same on Thursday?\"\n\nAvoid judging words. \"Good\" and \"bad\" food turns a log into a test, and people stop handing in tests. Describe what you see and what it does.\n\nAvoid debating the numbers. Calories and macros in Caltrac AI are estimates. If a number looks wrong, ask what was on the plate.\n\n## When the client replies\n\nYour client is notified in the app when you comment, and can reply on the same meal. The reply is the most useful part. It tells you the reason behind the meal: a long shift, a family dinner, nothing in the fridge.\n\nRead the replies before the next session and begin there. \"You said Wednesdays are hard because of the late meeting. Let's plan for that.\" It shows your client that their answer was read.\n\n## Keep up without living in the app\n\nSet a time for it. A short review once or twice a week per client, and a quick look the day before a session, is a rhythm you can keep up.\n\nThe inbox in Caltrac AI for Professionals shows replies, a client ending access, and a client replacing a goal you set, with unread counts. Start there. You see what needs you without opening every client."
+    },
+    {
+      "__component": "blog.image",
+      "image": "professional-inbox-unread.webp",
+      "alt": "Inbox showing a client's reply, a replaced goal and a client who removed access, two of them unread",
+      "layout": "inline"
+    },
+    {
+      "__component": "shared.rich-text",
+      "body": "## Stay within your scope\n\nWhat you may say about a client's food depends on your profession and on the rules where you work. If a log raises a medical question, or shows signs of disordered eating, refer the client to the right professional.\n\nCaltrac AI for Professionals is not a medical tool and does not give medical advice. It is not HIPAA compliant.\n\nGood feedback is small and regular: a few meals, a few words, one question. Over a month, that adds up.\n\nTo see the month as a whole, use the [progress view](https://affiliate.caltrac.ai/client-progress-tracker).\n\nSee how this fits your work as a [nutritionist](https://affiliate.caltrac.ai/for-nutritionists) or a [personal trainer](https://affiliate.caltrac.ai/for-personal-trainers).\n\nCaltrac AI for Professionals is free, with no subscriptions."
+    },
+    {
+      "__component": "blog.cta",
+      "label": "Apply on caltrac.ai",
+      "kind": "apply",
+      "campaign": "blog-food-log-feedback"
+    },
+    {
+      "__component": "shared.rich-text",
+      "body": "## Source\n\nChung C-F, et al. Opportunities to design better computer vision-assisted food diaries to support individuals and experts in dietary assessment: An observation and interview study with nutrition experts. PLOS Digital Health. 2024;3(11):e0000665. [https://doi.org/10.1371/journal.pdig.0000665](https://doi.org/10.1371/journal.pdig.0000665)"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "workout-builder-for-personal-trainers",
+  "seo": {
+    "title": "Free Workout Builder for Personal Trainers | Caltrac AI",
+    "description": "Build a 4-week workout plan for a client from a template, an earlier plan or an AI draft. Send it, and see the sessions they finish. Free, no subscriptions.",
+    "h1": "Workout builder for personal trainers",
+    "indexable": true,
+    "updated": "2026-12-29",
+    "breadcrumb": "Workout plans"
+  },
+  "shareImage": "workout-plans-for-clients-share.png",
+  "intro": "The workout builder in Caltrac AI for Professionals lets you build a 4-week workout plan for a client. Start it your way, change anything, preview it and send it. Your client accepts it in the [Caltrac AI app](/client-app), and you see the sessions they finish.\n\nDietitians, nutritionists and [personal trainers](/for-personal-trainers) can all send both kinds of plan: workout plans, and [meal plans](/meal-planning-software-for-dietitians).\n\nIt is free, with no subscriptions and no limit on connected clients.",
+  "heroImage": {
+    "image": "workout-plan-builder-for-personal-trainers.webp",
+    "alt": "Plan editor showing a sample four-week workout plan with its sessions"
+  },
+  "apply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "workout-builder-hero"
+  },
+  "link": {
+    "label": "How it works",
+    "href": "/how-it-works"
+  },
+  "sections": [
+    {
+      "heading": "Four ways to start a plan",
+      "body": "You do not have to begin with a blank page, though you can.\n\n- **An empty plan.** Build every week and session yourself.\n- **A template.** Start from one you saved in your library.\n- **An earlier plan.** Take a plan you already made and adjust it.\n- **An AI draft.** Caltrac AI drafts a plan from what your client shares with you. Add a note to steer it, such as \"three days, no machines\".\n\nAn AI draft is a starting point. You read it, change it and decide what is sent. AI drafts have a daily limit."
+    },
+    {
+      "heading": "Change anything, preview, then send",
+      "body": "Whatever you start from, every part of the plan can be changed. When it looks right, preview it as your client will see it. Then send it."
+    },
+    {
+      "heading": "Nothing starts until your client accepts",
+      "body": "A plan you send waits in your client's app. It starts only when they accept it. Until then you can withdraw it. Your client can also decline it, and you are told.\n\nA waiting plan ends by itself after 14 days if it is not accepted.\n\nA client has one workout plan at a time. When they accept a new one, it replaces the old one. The workouts they already logged stay.",
+      "images": [
+        {
+          "image": "client-accepts-workout-plan-phone.webp",
+          "alt": "A workout plan waiting to be accepted in the Caltrac AI app on a phone"
+        }
+      ]
+    },
+    {
+      "heading": "While the plan runs",
+      "body": "Once a plan is running, you see which sessions your client has done.\n\n- **Change it.** Days from today on can be changed. Your client is notified in the app and sees what changed.\n- **End it.** If the plan no longer fits.\n- **Send the next.** When the four weeks are over, or sooner.",
+      "images": [
+        {
+          "image": "workout-plan-progress-sessions-done.webp",
+          "alt": "A running workout plan with the finished sessions marked"
+        }
+      ]
+    },
+    {
+      "heading": "Your library",
+      "body": "Build your own material once and use it again.\n\n- **Your own exercises.** Write the steps. Add a video link if you have one.\n- **Templates.** Save a plan as a template for the next client.\n- **Copy a draft.** Copy a draft to other clients and adjust it for each."
+    },
+    {
+      "heading": "Checks before you send",
+      "body": "A plan is checked against what your client has shared.\n\n**A plan cannot be sent until you change it when it has:**\n\n- an exercise that does not suit a body area your client avoids,\n- an exercise that is too hard for a client whose training should stay easy,\n- a week without a rest day,\n- a session that is too long.\n\n**You get a warning, and can still send, when the plan has:**\n\n- equipment your client does not have,\n- a level above their experience,\n- a session on a day they do not prefer.\n\nThese checks work from what your client entered. They are not a safety guarantee."
+    },
+    {
+      "heading": "What your client needs",
+      "body": "- Workout plans are for clients aged 18 and over.\n- Your client needs Fitness turned on in their Caltrac AI app.\n- A client who connected with you earlier first agrees to the [longer sharing list](/how-your-clients-connect).\n\nYour client's answers to health questions are not shared with you. You are told one thing: whether their training should stay easy. That tells you the health questions raised something, but not what."
+    },
+    {
+      "heading": "What this is not",
+      "body": "Caltrac AI for Professionals is a tool for your own professional work. It does not give medical advice and does not promise results. You are responsible for staying within your own scope of practice and the rules where you work.\n\nIf the connection with a client ends, the client keeps the plan. You no longer see it."
+    }
+  ],
+  "faq": {
+    "heading": "Questions about workout plans",
+    "items": [
+      {
+        "question": "How long is a workout plan?",
+        "answer": "Four weeks."
+      },
+      {
+        "question": "Can a client have more than one workout plan at once?",
+        "answer": "No. One workout plan at a time. A newly accepted plan replaces the one before. Logged workouts stay."
+      },
+      {
+        "question": "What if my client does not accept the plan?",
+        "answer": "Nothing starts. Your client can decline it, and you are told. You can withdraw a waiting plan, and it ends by itself after 14 days."
+      },
+      {
+        "question": "Can I change a plan after it has started?",
+        "answer": "Yes, for days from today on. Your client is notified in the app and sees what changed."
+      },
+      {
+        "question": "Why can I not send my plan?",
+        "answer": "A plan cannot be sent while it has an exercise for a body area your client avoids, an exercise too hard for a client whose training should stay easy, a week without a rest day, or a session that is too long. Change that part and send again."
+      },
+      {
+        "question": "Is the AI draft sent to my client automatically?",
+        "answer": "No. A draft is yours to read and change. Nothing reaches your client until you send it, and nothing starts until they accept."
+      },
+      {
+        "question": "Can dietitians and nutritionists send workout plans too?",
+        "answer": "Yes. Every approved professional can. Stay within your own scope of practice and local rules."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "Nothing. It is free, with no subscriptions and no limit on connected clients. AI drafts have a daily limit, and you can send a few plans a day to the same client."
+      }
+    ]
+  },
+  "note": "Once a plan is running, follow the rest of the picture in the [client progress tracker](/client-progress-tracker).",
+  "closingHeading": "Ready to send your first plan?",
+  "closingText": "Apply for professional access. We review every application, and joining is free.",
+  "closingApply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "workout-builder-closing"
+  },
+  "closingLink": {
+    "label": "Already approved? Log in",
+    "href": "/login"
+  }
+}

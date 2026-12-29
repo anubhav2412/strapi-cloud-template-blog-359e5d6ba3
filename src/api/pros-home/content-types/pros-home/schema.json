@@ -36,6 +36,22 @@
       "component": "pros.feature-list",
       "required": true
     },
+    "canDoIntro": {
+      "type": "text"
+    },
+    "canDoNote": {
+      "type": "text"
+    },
+    "workspace": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.page-section"
+    },
+    "comments": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.page-section"
+    },
     "who": {
       "type": "component",
       "repeatable": false,

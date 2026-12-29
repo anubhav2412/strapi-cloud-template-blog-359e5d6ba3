@@ -26,7 +26,15 @@
         "dietitians-closing",
         "nutritionists-hero",
         "nutritionists-closing",
-        "blog-coming-soon"
+        "blog-coming-soon",
+        "workout-builder-hero",
+        "workout-builder-closing",
+        "meal-planning-hero",
+        "meal-planning-closing",
+        "client-progress-hero",
+        "client-progress-closing",
+        "client-app-hero",
+        "client-app-closing"
       ],
       "required": true
     }

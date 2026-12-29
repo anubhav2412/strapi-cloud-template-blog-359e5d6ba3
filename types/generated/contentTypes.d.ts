@@ -964,6 +964,8 @@ export interface ApiProsHomeProsHome extends Struct.SingleTypeSchema {
     applyPage: Schema.Attribute.RichText & Schema.Attribute.Required;
     canDo: Schema.Attribute.Component<'pros.feature-list', false> &
       Schema.Attribute.Required;
+    canDoIntro: Schema.Attribute.Text;
+    canDoNote: Schema.Attribute.Text;
     closingCampaign: Schema.Attribute.Enumeration<
       [
         'header',
@@ -982,6 +984,7 @@ export interface ApiProsHomeProsHome extends Struct.SingleTypeSchema {
       ]
     > &
       Schema.Attribute.Required;
+    comments: Schema.Attribute.Component<'pros.page-section', false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1012,6 +1015,7 @@ export interface ApiProsHomeProsHome extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     who: Schema.Attribute.Component<'pros.feature-list', false> &
       Schema.Attribute.Required;
+    workspace: Schema.Attribute.Component<'pros.page-section', false>;
   };
 }
 
@@ -1066,6 +1070,7 @@ export interface ApiProsHowItWorksProsHowItWorks
     sendPage: Schema.Attribute.RichText & Schema.Attribute.Required;
     seo: Schema.Attribute.Component<'pros.seo', false> &
       Schema.Attribute.Required;
+    setup: Schema.Attribute.Component<'pros.page-section', true>;
     steps: Schema.Attribute.Component<'pros.step-list', false> &
       Schema.Attribute.Required;
     updatedAt: Schema.Attribute.DateTime;
@@ -1109,9 +1114,11 @@ export interface ApiProsHowYourClientsConnectProsHowYourClientsConnect
       'api::pros-how-your-clients-connect.pros-how-your-clients-connect'
     > &
       Schema.Attribute.Private;
+    plans: Schema.Attribute.Component<'pros.page-section', false>;
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'pros.seo', false> &
       Schema.Attribute.Required;
+    staysWithYou: Schema.Attribute.Component<'pros.page-section', false>;
     steps: Schema.Attribute.Component<'pros.step-list', false> &
       Schema.Attribute.Required;
     stopping: Schema.Attribute.Component<'pros.section', false> &
@@ -1159,6 +1166,55 @@ export interface ApiProsLoginProsLogin extends Struct.SingleTypeSchema {
   };
 }
 
+export interface ApiProsPageProsPage extends Struct.CollectionTypeSchema {
+  collectionName: 'pros_pages';
+  info: {
+    description: 'Caltrac AI for Professionals: a feature page, one entry per address';
+    displayName: 'Pros \u2014 Page';
+    pluralName: 'pros-pages';
+    singularName: 'pros-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    apply: Schema.Attribute.Component<'pros.cta', false> &
+      Schema.Attribute.Required;
+    closingApply: Schema.Attribute.Component<'pros.cta', false> &
+      Schema.Attribute.Required;
+    closingHeading: Schema.Attribute.String & Schema.Attribute.Required;
+    closingLink: Schema.Attribute.Component<'pros.link', false>;
+    closingText: Schema.Attribute.Text & Schema.Attribute.Required;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    faq: Schema.Attribute.Component<'pros.faq-list', false> &
+      Schema.Attribute.Required;
+    heroImage: Schema.Attribute.Component<'pros.image', false> &
+      Schema.Attribute.Required;
+    intro: Schema.Attribute.RichText & Schema.Attribute.Required;
+    link: Schema.Attribute.Component<'pros.link', false> &
+      Schema.Attribute.Required;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::pros-page.pros-page'
+    > &
+      Schema.Attribute.Private;
+    note: Schema.Attribute.RichText;
+    publishedAt: Schema.Attribute.DateTime;
+    sections: Schema.Attribute.Component<'pros.page-section', true> &
+      Schema.Attribute.Required;
+    seo: Schema.Attribute.Component<'pros.seo', false> &
+      Schema.Attribute.Required;
+    shareImage: Schema.Attribute.Media<'images'>;
+    slug: Schema.Attribute.UID & Schema.Attribute.Required;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiProsSiteProsSite extends Struct.SingleTypeSchema {
   collectionName: 'pros_sites';
   info: {
@@ -1187,6 +1243,8 @@ export interface ApiProsSiteProsSite extends Struct.SingleTypeSchema {
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     descriptor: Schema.Attribute.RichText & Schema.Attribute.Required;
+    features: Schema.Attribute.Component<'pros.link', true>;
+    featuresLabel: Schema.Attribute.String;
     focus: Schema.Attribute.Component<'pros.section', false> &
       Schema.Attribute.Required;
     footerAppHeading: Schema.Attribute.String & Schema.Attribute.Required;
@@ -1792,6 +1850,7 @@ declare module '@strapi/strapi' {
       'api::pros-how-it-works.pros-how-it-works': ApiProsHowItWorksProsHowItWorks;
       'api::pros-how-your-clients-connect.pros-how-your-clients-connect': ApiProsHowYourClientsConnectProsHowYourClientsConnect;
       'api::pros-login.pros-login': ApiProsLoginProsLogin;
+      'api::pros-page.pros-page': ApiProsPageProsPage;
       'api::pros-site.pros-site': ApiProsSiteProsSite;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;

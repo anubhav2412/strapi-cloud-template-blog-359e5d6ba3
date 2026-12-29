@@ -1,0 +1,126 @@
+{
+  "slug": "meal-planning-software-for-dietitians",
+  "seo": {
+    "title": "Meal Planning Software for Dietitians | Caltrac AI",
+    "description": "Build a client meal plan for 3, 5 or 7 days or two weeks, with the day's calories and macros beside the client's goal. Free, no subscriptions.",
+    "h1": "Meal planning software for dietitians and nutritionists",
+    "indexable": true,
+    "updated": "2026-12-29",
+    "breadcrumb": "Meal plans"
+  },
+  "shareImage": "meal-plans-for-clients-share.png",
+  "intro": "Caltrac AI for Professionals is free meal planning software for building a client's meal plan. As you build, the day's calories and macros stand beside your client's goal. Send the plan, your client accepts it in the [Caltrac AI app](/client-app), and you see the dishes they log.\n\n[Dietitians](/for-dietitians), [nutritionists](/for-nutritionists) and personal trainers can all send both kinds of plan: meal plans, and [workout plans](/workout-builder-for-personal-trainers).\n\nIt is free, with no subscriptions and no limit on connected clients.",
+  "heroImage": {
+    "image": "meal-plan-builder-with-client-goal.webp",
+    "alt": "Meal plan editor showing a day's calories and macros beside the client's goal"
+  },
+  "apply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "meal-planning-hero"
+  },
+  "link": {
+    "label": "How it works",
+    "href": "/how-it-works"
+  },
+  "sections": [
+    {
+      "heading": "Choose the length: 3, 5 or 7 days, or two weeks",
+      "body": "Pick the length that fits your client. A short plan to try something. A full week. Or two weeks for a longer stretch."
+    },
+    {
+      "heading": "Four ways to start a plan",
+      "body": "- **An empty plan.** Build each day yourself.\n- **A template.** Start from one you saved in your library.\n- **An earlier plan.** Take a plan you already made and adjust it.\n- **An AI draft.** Caltrac AI drafts a plan from what your client shares with you. Add a note to steer it.\n\nAn AI draft is a starting point. You read it, change it and decide what is sent. AI drafts have a daily limit.\n\nEverything in a plan can be changed. Preview it as your client will see it, then send it."
+    },
+    {
+      "heading": "The day's numbers beside your client's goal",
+      "body": "While you build, each day shows its calories, protein, carbs and fat next to [the goal your client has](/client-progress-tracker). You see at once whether a day fits, without adding anything up yourself.\n\nAll numbers are estimates."
+    },
+    {
+      "heading": "Your own dishes",
+      "body": "Add your own dishes to your library. Caltrac AI works out the nutrition and the allergens from the ingredients and grams you enter. The numbers are estimates. Use a dish in any plan, save plans as templates, and copy a draft to other clients.",
+      "images": [
+        {
+          "image": "meal-plan-own-dishes-library.webp",
+          "alt": "Dishes in the library with their estimated nutrition and listed allergens"
+        }
+      ]
+    },
+    {
+      "heading": "An allergen check, and its limits",
+      "body": "A dish that contains one of the allergens the client has listed is refused. A dish is also refused when an ingredient cannot be judged.\n\nThis is a check against the client's list. It is not a guarantee that a meal is safe for someone with an allergy. You and your client remain responsible for what is eaten."
+    },
+    {
+      "heading": "Nothing starts until your client accepts",
+      "body": "A plan you send waits in your client's app. It starts only when they accept it. Until then you can withdraw it. Your client can also decline it, and you are told.\n\nA waiting plan ends by itself after 14 days if it is not accepted.\n\nA client has one meal plan at a time. When they accept a new one, it replaces the old one. The meals they already logged stay.",
+      "images": [
+        {
+          "image": "client-accepts-meal-plan-phone.webp",
+          "alt": "A meal plan waiting to be accepted in the Caltrac AI app on a phone"
+        }
+      ]
+    },
+    {
+      "heading": "While the plan runs",
+      "body": "Once a plan is running, you see which of its dishes your client logged.\n\n- **Change it.** Days from today on can be changed. Your client is notified in the app and sees what changed.\n- **End it.** If the plan no longer fits.\n- **Send the next.** When this one is over, or sooner."
+    },
+    {
+      "heading": "What your client needs",
+      "body": "- Meal plans are for clients aged 18 and over.\n- A client who connected with you earlier first agrees to the [longer sharing list](/how-your-clients-connect)."
+    },
+    {
+      "heading": "What this is not",
+      "body": "Caltrac AI for Professionals is a tool for your own professional work. It is not for medical or therapeutic diets. It does not give medical advice and does not promise results. It is not HIPAA compliant.\n\nYou are responsible for staying within your own scope of practice and the rules where you work.\n\nIf the connection with a client ends, the client keeps the plan. You no longer see it."
+    }
+  ],
+  "faq": {
+    "heading": "Questions about meal plans",
+    "items": [
+      {
+        "question": "How long can a meal plan be?",
+        "answer": "3, 5 or 7 days, or two weeks."
+      },
+      {
+        "question": "Can a client have more than one meal plan at once?",
+        "answer": "No. One meal plan at a time. A newly accepted plan replaces the one before. Logged meals stay."
+      },
+      {
+        "question": "Does the allergen check make a plan safe for a client with an allergy?",
+        "answer": "No. A dish with one of the client's listed allergens is refused, and so is a dish with an ingredient that cannot be judged. That is a check against the client's list, not a guarantee."
+      },
+      {
+        "question": "Are the calories and macros exact?",
+        "answer": "No. They are estimates.",
+        "structuredData": false
+      },
+      {
+        "question": "Is the AI draft sent to my client automatically?",
+        "answer": "No. A draft is yours to read and change. Nothing reaches your client until you send it, and nothing starts until they accept.",
+        "structuredData": false
+      },
+      {
+        "question": "Can personal trainers send meal plans?",
+        "answer": "Every approved professional can. Stay within your own scope of practice and the rules where you work."
+      },
+      {
+        "question": "What if my client does not accept the plan?",
+        "answer": "Nothing starts. Your client can decline it, and you are told. You can withdraw a waiting plan, and it ends by itself after 14 days.",
+        "structuredData": false
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "Nothing. It is free, with no subscriptions and no limit on connected clients. AI drafts have a daily limit, and you can send a few plans a day to the same client.",
+        "structuredData": false
+      }
+    ]
+  },
+  "closingHeading": "Ready to send your first meal plan?",
+  "closingText": "Apply for professional access. We review every application, and joining is free.",
+  "closingApply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "meal-planning-closing"
+  },
+  "closingLink": {
+    "label": "Already approved? Log in",
+    "href": "/login"
+  }
+}

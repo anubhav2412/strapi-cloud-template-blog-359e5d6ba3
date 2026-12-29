@@ -1,0 +1,89 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pros_pages",
+  "info": {
+    "singularName": "pros-page",
+    "pluralName": "pros-pages",
+    "displayName": "Pros — Page",
+    "description": "Caltrac AI for Professionals: a feature page, one entry per address"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.seo",
+      "required": true
+    },
+    "shareImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "intro": {
+      "type": "richtext",
+      "required": true
+    },
+    "heroImage": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.image",
+      "required": true
+    },
+    "apply": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.cta",
+      "required": true
+    },
+    "link": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.link",
+      "required": true
+    },
+    "sections": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pros.page-section",
+      "required": true
+    },
+    "faq": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.faq-list",
+      "required": true
+    },
+    "note": {
+      "type": "richtext"
+    },
+    "closingHeading": {
+      "type": "string",
+      "required": true
+    },
+    "closingText": {
+      "type": "text",
+      "required": true
+    },
+    "closingApply": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.cta",
+      "required": true
+    },
+    "closingLink": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.link"
+    }
+  }
+}
