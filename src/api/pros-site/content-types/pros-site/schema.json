@@ -86,6 +86,14 @@
       "component": "pros.link",
       "required": true
     },
+    "featuresLabel": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pros.link"
+    },
     "headerLinks": {
       "type": "component",
       "repeatable": true,

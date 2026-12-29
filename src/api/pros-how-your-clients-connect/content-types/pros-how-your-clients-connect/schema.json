@@ -48,6 +48,16 @@
       "component": "pros.section",
       "required": true
     },
+    "staysWithYou": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.page-section"
+    },
+    "plans": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.page-section"
+    },
     "stopping": {
       "type": "component",
       "repeatable": false,

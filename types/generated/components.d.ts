@@ -233,6 +233,14 @@ export interface ProsCta extends Struct.ComponentSchema {
         'nutritionists-hero',
         'nutritionists-closing',
         'blog-coming-soon',
+        'workout-builder-hero',
+        'workout-builder-closing',
+        'meal-planning-hero',
+        'meal-planning-closing',
+        'client-progress-hero',
+        'client-progress-closing',
+        'client-app-hero',
+        'client-app-closing',
       ]
     > &
       Schema.Attribute.Required;
@@ -344,6 +352,20 @@ export interface ProsLink extends Struct.ComponentSchema {
   attributes: {
     href: Schema.Attribute.String & Schema.Attribute.Required;
     label: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
+export interface ProsPageSection extends Struct.ComponentSchema {
+  collectionName: 'components_pros_page_sections';
+  info: {
+    description: 'A heading, a text with lists and links, and the pictures beside it';
+    displayName: 'Page section';
+    icon: 'layout';
+  };
+  attributes: {
+    body: Schema.Attribute.RichText & Schema.Attribute.Required;
+    heading: Schema.Attribute.String & Schema.Attribute.Required;
+    images: Schema.Attribute.Component<'pros.image', true>;
   };
 }
 
@@ -527,6 +549,7 @@ declare module '@strapi/strapi' {
       'pros.image': ProsImage;
       'pros.key-fact': ProsKeyFact;
       'pros.link': ProsLink;
+      'pros.page-section': ProsPageSection;
       'pros.proof-video': ProsProofVideo;
       'pros.section': ProsSection;
       'pros.seo': ProsSeo;

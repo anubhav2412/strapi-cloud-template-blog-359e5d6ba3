@@ -15,7 +15,12 @@
  * The blog's two items follow the same rules under their own keys in the same
  * record: `blog-category`, the "Professionals" category (data/pros/blog-category.json),
  * and `blog-sample`, an article that uses every block (data/pros/blog-sample.json).
- * Each counts as present when a category or article with its slug exists. The
+ * The feature pages (data/pros/page-<slug>.json) and the guide
+ * "How to give feedback on a client's food log" (data/pros/blog-food-log-feedback.json)
+ * follow the same rules, each as a draft that an editor publishes. The guide's
+ * author is Caltrac Team when that author exists.
+ *
+ * Each counts as present when a category, article or page with its slug exists. The
  * sample is created as a draft and never published; it goes in the
  * professionals category when one with that slug exists.
  *
@@ -50,17 +55,37 @@ const SINGLE_TYPES = [
   'pros-blog-landing',
 ];
 
+// The feature pages, one entry of api::pros-page.pros-page each, by address.
+const PAGE_SLUGS = [
+  'workout-builder-for-personal-trainers',
+  'meal-planning-software-for-dietitians',
+  'client-progress-tracker',
+  'client-app',
+];
+
+const PAGE_UID = 'api::pros-page.pros-page';
 const CATEGORY_UID = 'api::category.category';
 const ARTICLE_UID = 'api::article.article';
+const AUTHOR_UID = 'api::author.author';
 
 // Everything the seed creates, in order: the pros single types (any document
 // counts as present), then the blog's category and its sample article (a
 // document with the item's slug counts as present). The sample comes after the
-// category it goes in.
+// category it goes in. The feature pages and the guide are drafts too: an editor
+// reads them and publishes them.
 const SEED_ITEMS = [
   ...SINGLE_TYPES.map((type) => ({ key: type, uid: `api::${type}.${type}`, status: 'published' })),
   { key: 'blog-category', uid: CATEGORY_UID, bySlug: true },
   { key: 'blog-sample', uid: ARTICLE_UID, bySlug: true, status: 'draft', inBlogCategory: true },
+  ...PAGE_SLUGS.map((slug) => ({ key: `page-${slug}`, uid: PAGE_UID, bySlug: true, status: 'draft' })),
+  {
+    key: 'blog-food-log-feedback',
+    uid: ARTICLE_UID,
+    bySlug: true,
+    status: 'draft',
+    inBlogCategory: true,
+    author: 'caltrac-team',
+  },
 ];
 const SEED_KEYS = SEED_ITEMS.map((item) => item.key);
 
@@ -225,7 +250,7 @@ async function seed(strapi, { reseed = [] } = {}) {
         }
       };
 
-      for (const { key, uid, bySlug, status, inBlogCategory } of SEED_ITEMS) {
+      for (const { key, uid, bySlug, status, inBlogCategory, author } of SEED_ITEMS) {
         current = key;
         const model = strapi.contentTypes[uid];
         if (!model) {
@@ -262,6 +287,13 @@ async function seed(strapi, { reseed = [] } = {}) {
           });
           if (category) {
             documentData.category = category.documentId;
+          }
+        }
+
+        if (author) {
+          const found = await strapi.db.query(AUTHOR_UID).findOne({ where: { slug: author }, select: ['documentId'] });
+          if (found) {
+            documentData.author = found.documentId;
           }
         }
 

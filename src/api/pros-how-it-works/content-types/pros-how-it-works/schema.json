@@ -28,6 +28,11 @@
       "component": "pros.step-list",
       "required": true
     },
+    "setup": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pros.page-section"
+    },
     "can": {
       "type": "component",
       "repeatable": false,

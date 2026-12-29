@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_pros_page_sections",
+  "info": {
+    "displayName": "Page section",
+    "icon": "layout",
+    "description": "A heading, a text with lists and links, and the pictures beside it"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "body": {
+      "type": "richtext",
+      "required": true
+    },
+    "images": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pros.image"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "client-app",
+  "seo": {
+    "title": "The Free Calorie Tracking App for Your Clients | Caltrac AI",
+    "description": "What your clients get in Caltrac AI: photo and barcode logging, Chef Cal, Fitness, Apple Watch and 22 languages. Free, no subscriptions.",
+    "h1": "The app your clients use",
+    "indexable": true,
+    "updated": "2026-12-29",
+    "breadcrumb": "The client app"
+  },
+  "shareImage": "client-app-share.png",
+  "intro": "Your clients log their meals in Caltrac AI, a calorie and macro tracking app for iPhone and Android. It is free, with no subscriptions. This page shows what your clients get, so you know what you are recommending.\n\nWhat you see as their professional is a separate matter. Your client decides that, and it is set out near the end of this page.",
+  "heroImage": {
+    "image": "calorie-tracking-app-for-clients.webp",
+    "alt": "A day in progress in the Caltrac AI app on a phone, with calories left and macros"
+  },
+  "apply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "client-app-hero"
+  },
+  "link": {
+    "label": "How your clients connect",
+    "href": "/how-your-clients-connect"
+  },
+  "sections": [
+    {
+      "heading": "Free for your clients, with no subscriptions",
+      "body": "Caltrac AI is [free](https://caltrac.ai/pricing) to download and free to use. There is no subscription. You can recommend it without asking a client to pay for anything."
+    },
+    {
+      "heading": "Ways your clients can log a meal",
+      "body": "A food log only helps if it gets filled in. Caltrac AI gives your clients several ways to log, so they can use the one that suits the moment.\n\n- **A photo.** Your client takes a picture of the meal. Caltrac AI estimates the calories and macros.\n- **A description.** A short text such as \"two eggs, toast with butter, black coffee\" works too.\n- **A barcode.** For packaged food, your client [scans the barcode](https://caltrac.ai/calorie-scanner). Barcode scanning is offered where available.\n- **Voice.** On iPhone, your client can speak a meal in the app, or use Siri in English. On Android, the voice key of the keyboard does the job.\n- **Favorites and repeat.** A meal that comes back often can be saved as a favorite or repeated, so it takes a moment to log.\n\nAll numbers are estimates. Your client can correct a meal after logging it.",
+      "images": [
+        {
+          "image": "client-app-photo-meal-logging.webp",
+          "alt": "A logged meal in the Caltrac AI app with a picture of the food and its estimated calories and macros"
+        },
+        {
+          "image": "client-app-barcode-scan.webp",
+          "alt": "A packaged food found by barcode in the Caltrac AI app, with its nutrition"
+        }
+      ]
+    },
+    {
+      "heading": "Before they eat: Quick check and Restaurant mode",
+      "body": "Two features help before a meal, not after it.\n\n- **Quick check.** Shows a food's numbers before your client eats it, without adding it to the day.\n- **Restaurant mode.** Shows which dishes on a menu fit what is left of the day. Restaurant mode is offered where available."
+    },
+    {
+      "heading": "Chef Cal: dish ideas, plans and a shopping list",
+      "body": "Chef Cal suggests dishes and builds a [meal plan](https://caltrac.ai/meal-planner) for 3, 5 or 7 days, with a shopping list. It is your client's own tool for deciding what to eat next.",
+      "images": [
+        {
+          "image": "client-app-chef-cal.webp",
+          "alt": "Chef Cal in the Caltrac AI app showing a dish idea and the week plan"
+        }
+      ]
+    },
+    {
+      "heading": "Fitness and a workout plan",
+      "body": "Clients aged 18 and over can use Fitness, with a [workout plan](https://caltrac.ai/workout-planner) in the app.\n\n**Plans from you.** You can send a connected client a [workout plan](/workout-builder-for-personal-trainers) or a [meal plan](/meal-planning-software-for-dietitians). Nothing starts until your client accepts it in the app.",
+      "images": [
+        {
+          "image": "client-app-fitness-workout.webp",
+          "alt": "A workout plan in the Fitness part of the Caltrac AI app"
+        }
+      ]
+    },
+    {
+      "heading": "Water, body weight and the assistant",
+      "body": "Your clients can also track water and body weight in the app. These are theirs alone: a professional does not see them.\n\nThe app also has an assistant. It can answer questions about your client's day, log a meal, and change goals when your client confirms."
+    },
+    {
+      "heading": "Apple Watch, widgets and 22 languages",
+      "body": "- **[Apple Watch.](https://caltrac.ai/apple-watch)** Clients with an iPhone can use the Caltrac AI app on Apple Watch.\n- **Widgets.** On iPhone and Android, clients can keep their day in view without opening the app.\n- **22 languages.** Clients can use the app in the language they are most at home in.",
+      "images": [
+        {
+          "image": "client-app-apple-watch.webp",
+          "alt": "The Caltrac AI app on an Apple Watch showing the day's calories"
+        }
+      ]
+    },
+    {
+      "heading": "What you see, and what stays with your client",
+      "body": "Using the app does not share anything with you. Your client chooses to connect with you through Caltrac Connect, using your code, and can end the connection at any time.\n\nOnce you accept the request, your client shares: meals, goals, progress, workouts, both kinds of plan whoever made them, diet, allergies, avoided foods, training setup, areas to avoid and how they follow their plans. You can comment on a meal and [set their calorie and macro goals](/client-progress-tracker).\n\nSome things stay with your client:\n\n- Water is not shared.\n- Body weight is not shared.\n- Answers to health questions stay private. You are told whether the client's training should stay easy, which shows that the health questions raised something, but not what.\n\nCaltrac AI is not a medical tool, does not give medical advice, and is not HIPAA compliant."
+    }
+  ],
+  "faq": {
+    "heading": "Questions about the client app",
+    "items": [
+      {
+        "question": "Is the app really free for my clients?",
+        "answer": "Yes. Caltrac AI is free, with no subscriptions."
+      },
+      {
+        "question": "Which phones does it need?",
+        "answer": "An iPhone or an Android phone. The Apple Watch app needs an iPhone.",
+        "structuredData": false
+      },
+      {
+        "question": "Do my clients need the app to share meals with me?",
+        "answer": "Yes. Meals are logged in the Caltrac AI app, and [your client connects with you](/how-your-clients-connect) from inside it."
+      },
+      {
+        "question": "Can my clients use it in their own language?",
+        "answer": "The app is available in 22 languages. Siri, on iPhone, works in English."
+      },
+      {
+        "question": "Is barcode scanning available everywhere?",
+        "answer": "Barcode scanning and Restaurant mode are offered where available."
+      },
+      {
+        "question": "Are the calories and macros exact?",
+        "answer": "No. They are estimates. Your client can correct a meal.",
+        "structuredData": false
+      },
+      {
+        "question": "Can I see my client's water or body weight?",
+        "answer": "No. Those are not shared with a professional."
+      },
+      {
+        "question": "Does my client have to connect with me to use the app?",
+        "answer": "No. The app works on its own. Connecting is your client's choice, and they can end it at any time."
+      }
+    ]
+  },
+  "note": "More answers for professionals are in the [FAQ](/faq).",
+  "closingHeading": "Ready to see your clients' meals?",
+  "closingText": "Apply for professional access. Then give your clients your code.",
+  "closingApply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "client-app-closing"
+  }
+}

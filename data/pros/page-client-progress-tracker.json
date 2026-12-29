@@ -1,0 +1,120 @@
+{
+  "slug": "client-progress-tracker",
+  "seo": {
+    "title": "Client Progress Tracker for Professionals | Caltrac AI",
+    "description": "Set a client's calorie and macro goals, then see the month against them: days on target, averages and macro split. Free for approved professionals.",
+    "h1": "Client progress tracker: goals and the month at a glance",
+    "indexable": true,
+    "updated": "2026-12-29",
+    "breadcrumb": "Goals and progress"
+  },
+  "shareImage": "client-goals-and-progress-share.png",
+  "intro": "The client progress tracker in Caltrac AI for Professionals starts with the goal. Set a client's calorie and macro goals, then see how the month went against them. You see days on target, averages and the macro split, and you can open any day for the detail.\n\nIt is free for approved professionals, with no subscriptions.",
+  "heroImage": {
+    "image": "client-nutrition-progress-month.webp",
+    "alt": "Summary and first two weeks of a sample client's month: 18 of 27 logged days on target, averages and macro split."
+  },
+  "apply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "client-progress-hero"
+  },
+  "link": {
+    "label": "How it works",
+    "href": "/how-it-works"
+  },
+  "sections": [
+    {
+      "heading": "Set and change calorie and macro goals",
+      "body": "Open a connected client and set their daily calorie goal and their macro goals: protein, carbs and fat. You can change them whenever the plan changes: a new training block, a new phase, or a talk with the client about what is realistic.\n\nThe goals you set are the ones your client sees in the Caltrac AI app."
+    },
+    {
+      "heading": "Your client is told when a goal changes",
+      "body": "When you change a goal, your client is notified in the app. They do not have to find out by noticing a different number.\n\nIt works the other way too. When a client replaces a goal you set with their own, your inbox says so."
+    },
+    {
+      "heading": "Earlier goals stay, and you can bring one back",
+      "body": "Earlier goals from the time you can see are kept, with their dates. That time starts 30 days before your client's connection with you was accepted. Within it, you can look back at what a client was aiming for.\n\nIf a change did not work out, bring an earlier goal back. You do not have to type it in again.",
+      "images": [
+        {
+          "image": "client-macro-goals-history.webp",
+          "alt": "A client's calorie and macro goals with a list of earlier goals and their dates"
+        }
+      ]
+    },
+    {
+      "heading": "The month at a glance",
+      "body": "The progress view shows a whole month as a calendar. Each day is marked against the client's goal, so a pattern is easy to see: a strong start that fades, weekends that drift, or a steady month.\n\nThis is the view to open before a session or an appointment. It takes a moment and tells you where to look."
+    },
+    {
+      "heading": "Each day is measured against the goal that applied that day",
+      "body": "Goals change. A day in the first week is measured against the goal the client had in the first week, not against today's goal.\n\nSo when you raise or lower a goal in the middle of the month, the days before the change keep their meaning."
+    },
+    {
+      "heading": "Days on target, averages and macro split",
+      "body": "Beside the calendar you see:\n\n- **Days on target.** A day counts when your client reached every goal that was set for that day.\n- **Averages.** The client's average intake over the month, shown beside the goal.\n- **Macro split.** How the month's intake divides across the macros.\n\nTogether they show how often the goals were reached, and how the month's averages stand beside them."
+    },
+    {
+      "heading": "Open a day for the detail",
+      "body": "Select any day to see what is behind it: calories against the goal, protein, carbs and fat, how many meals were logged, net calories, and the goal that applied that day.\n\nThe meals themselves are in the client's Meals tab. That is where you [comment on a meal](/blog/food-log-feedback). Your client is notified in the app and can reply.",
+      "images": [
+        {
+          "image": "client-day-detail.webp",
+          "alt": "One day of a sample client: calories against the goal, goal met, and protein, net carbs and fat."
+        }
+      ]
+    },
+    {
+      "heading": "Numbers are estimates",
+      "body": "Calories and macros in Caltrac AI are estimates. They come from what your client logs, and a photo or a short description cannot be exact. Use them to see patterns and to start a conversation, not as a measurement.\n\nCaltrac AI for Professionals is not a medical tool and does not give medical advice. It is not HIPAA compliant."
+    }
+  ],
+  "faq": {
+    "heading": "Questions about goals and progress",
+    "items": [
+      {
+        "question": "Can I set a client's calorie and macro goals?",
+        "answer": "Yes. Once a client has connected with you through Caltrac Connect, you can set and change their calorie goal and their protein, carbs and fat goals. The client is notified in the app of each change.",
+        "structuredData": false
+      },
+      {
+        "question": "Does my client see the goals I set?",
+        "answer": "Yes. They appear in the client's Caltrac AI app, and the client is notified in the app when you change them."
+      },
+      {
+        "question": "What happens to the old goal when I set a new one?",
+        "answer": "Earlier goals from the time you can see are kept, with their dates. You can bring one back."
+      },
+      {
+        "question": "When does a day count as on target?",
+        "answer": "When your client reached every goal that was set for that day."
+      },
+      {
+        "question": "If I change a goal mid-month, does the whole month change?",
+        "answer": "No. Each day is measured against the goal that applied on that day."
+      },
+      {
+        "question": "How far back can I see?",
+        "answer": "You see from 30 days before your client's connection with you was accepted, onward. The progress view shows one month at a time, and you can open earlier months within that time."
+      },
+      {
+        "question": "Are the numbers exact?",
+        "answer": "No. They are estimates based on what the client logged."
+      },
+      {
+        "question": "What does this cost?",
+        "answer": "Nothing. Caltrac AI for Professionals is free, with no subscriptions."
+      }
+    ]
+  },
+  "note": "See how this fits your work as a [dietitian](/for-dietitians), [nutritionist](/for-nutritionists) or [personal trainer](/for-personal-trainers). You can also send a client a [meal plan](/meal-planning-software-for-dietitians), read the guide on [how to track client nutrition](/blog/how-to-track-client-nutrition), or find more answers in the [FAQ](/faq).",
+  "closingHeading": "Ready to see how your clients' month went?",
+  "closingText": "Apply for professional access. We review every application, and joining is free.",
+  "closingApply": {
+    "label": "Apply on caltrac.ai",
+    "campaign": "client-progress-closing"
+  },
+  "closingLink": {
+    "label": "Already approved? Log in",
+    "href": "/login"
+  }
+}
