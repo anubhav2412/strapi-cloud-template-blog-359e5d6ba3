@@ -79,6 +79,11 @@
     "installHeading": {
       "type": "string",
       "required": true
+    },
+    "sharingChoice": {
+      "type": "component",
+      "repeatable": false,
+      "component": "pros.page-section"
     }
   }
 }

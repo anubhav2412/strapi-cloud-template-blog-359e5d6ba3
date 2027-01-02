@@ -212,6 +212,9 @@
     "accessWording": {
       "type": "text",
       "required": true
+    },
+    "pricingMessage": {
+      "type": "text"
     }
   }
 }

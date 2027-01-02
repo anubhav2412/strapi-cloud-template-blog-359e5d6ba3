@@ -34,7 +34,11 @@
         "client-progress-hero",
         "client-progress-closing",
         "client-app-hero",
-        "client-app-closing"
+        "client-app-closing",
+        "tracking-hero",
+        "tracking-closing",
+        "coaches-hero",
+        "coaches-closing"
       ],
       "required": true
     }
