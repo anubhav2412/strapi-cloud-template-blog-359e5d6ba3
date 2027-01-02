@@ -241,6 +241,10 @@ export interface ProsCta extends Struct.ComponentSchema {
         'client-progress-closing',
         'client-app-hero',
         'client-app-closing',
+        'tracking-hero',
+        'tracking-closing',
+        'coaches-hero',
+        'coaches-closing',
       ]
     > &
       Schema.Attribute.Required;

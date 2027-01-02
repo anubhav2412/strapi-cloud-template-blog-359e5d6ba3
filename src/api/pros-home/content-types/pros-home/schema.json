@@ -116,6 +116,11 @@
         "blog-coming-soon"
       ],
       "required": true
+    },
+    "story": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pros.page-section"
     }
   }
 }

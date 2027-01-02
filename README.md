@@ -50,18 +50,18 @@ Ten single types and one collection type, each with draft and publish. The site 
 
 | Single type | Page | Holds |
 | --- | --- | --- |
-| `pros-site` | every page | Names, emails and URLs; the Apply link's UTM source and medium; the wordmark and its qualifier ("for Professionals"); the logo; the header and footer links, with the Features menu (`featuresLabel`, `features`); the store badges; the Organization contact type; the key facts; the shared sections (focus, client control, four steps, scope); the proof screenshots and video; the closing block; and the two sentences that live once (`hipaaClause`, `accessWording`) |
-| `pros-home` | `/` | SEO, hero, what you can do (with an optional line above and below the list), the optional workspace and comments sections, who it's for, how a meal gets logged, common questions |
+| `pros-site` | every page | Names, emails and URLs; the Apply link's UTM source and medium; the wordmark and its qualifier ("for Professionals"); the logo; the header and footer links, with the Features menu (`featuresLabel`, `features`); the store badges; the Organization contact type; the key facts; the shared sections (focus, client control, four steps, scope); the proof screenshots and video; the closing block; the two sentences that live once (`hipaaClause`, `accessWording`); and the optional price line (`pricingMessage`) |
+| `pros-home` | `/` | SEO, hero, what you can do (with an optional line above and below the list), the optional workspace and comments sections, who it's for, how a meal gets logged, common questions, and the optional `story` sections of the new layout |
 | `pros-how-it-works` | `/how-it-works` | SEO, intro, the steps, the optional setup sections shown before the last step, what a professional can and cannot do, how clients connect |
 | `pros-faq` | `/faq` | SEO, the FAQ sections |
 | `pros-for-personal-trainers` | `/for-personal-trainers` | SEO, hero, benefits, getting clients, a week, FAQ |
 | `pros-for-dietitians` | `/for-dietitians` | SEO, hero, fits, review, estimates and their screenshot, privacy, FAQ |
 | `pros-for-nutritionists` | `/for-nutritionists` | SEO, hero, time saved, conversations, FAQ |
-| `pros-how-your-clients-connect` | `/how-your-clients-connect` | SEO, the page's sections (with the optional "What stays with you" and plan sections), steps, FAQ, the install heading |
+| `pros-how-your-clients-connect` | `/how-your-clients-connect` | SEO, the page's sections (with the optional "What stays with you" and plan sections), steps, FAQ, the install heading, and the optional `sharingChoice` section of the new layout |
 | `pros-login` | `/login` | SEO and the copy around the sign-in card |
 | `pros-blog-landing` | `/blog` | SEO, the coming-soon line, Apply button, mascot |
 
-The collection type `pros-page` holds the feature pages, one entry each: SEO, share picture, opening text and picture, two buttons, the sections, the questions, a line of links and the closing block. The entry's `slug` is the page's address, and the site asks only for the four it knows: `workout-builder-for-personal-trainers`, `meal-planning-software-for-dietitians`, `client-progress-tracker` and `client-app`. An entry with another slug shows nowhere; a fifth page needs a change in the site's code. Do not change a published entry's `slug`. An entry that is unpublished or fails a check falls back alone, to the site's stored copy of that page, while a fault in a single type sends the whole site to its stored copy.
+The collection type `pros-page` holds the feature pages, one entry each: SEO, share picture, opening text and picture, two buttons, the sections, the questions, a line of links and the closing block. The entry's `slug` is the page's address, and the site asks only for the ones it knows: `workout-builder-for-personal-trainers`, `meal-planning-software-for-dietitians`, `client-progress-tracker` and `client-app`, and with the new layout also `client-nutrition-tracking`, `for-nutrition-coaches`, `for-personal-trainers`, `for-nutritionists` and `for-dietitians`. An entry with another slug shows nowhere; another page needs a change in the site's code. Do not change a published entry's `slug`. An entry that is unpublished or fails a check falls back alone, to the site's stored copy of that page, while a fault in a single type sends the whole site to its stored copy.
 
 The components, in the `pros` category:
 
@@ -236,6 +236,30 @@ npm run seed:pros
 `data/pros/` holds the content the pros types were seeded with on day one, taken from the affiliate site's copy at that time, the blog's category and sample article, and the first text of the feature pages and of one guide. It seeded each one once. It is not regenerated, and it is not edited.
 
 Once the site is live, the published content in this Strapi is the source of truth: content changes are made in the admin. The affiliate site keeps a committed fallback snapshot of that published content. It is refreshed with `npm run pros:snapshot` in the Caltrac-affiliate repo, run with `STRAPI_API_URL` and a read-only `STRAPI_PROS_TOKEN`.
+
+### Migrating pros content
+
+`scripts/migrate-pros-content.js` changes reviewed fields of the pros types and the professionals' articles over the REST API. Strapi Cloud has no shell, so it runs on a developer's machine. It needs no packages.
+
+This repository is public. **The manifest (the text to publish), the journal (what was there before) and the token never go in it.** The tool refuses a manifest or a journal inside the repository, except under `tests/` and `.tmp/`.
+
+```
+export PROS_MIGRATION_TOKEN=...      # never on the command line
+node scripts/migrate-pros-content.js dry-run  --url <strapi> --manifest <file>
+node scripts/migrate-pros-content.js apply    --url <strapi> --manifest <file> --journal <new file> --confirm <host> --publish
+node scripts/migrate-pros-content.js rollback --url <strapi> --journal <file> --confirm <host>
+```
+
+- Against any host but this machine, `apply` and `rollback` also need `PROS_MIGRATION_REMOTE=<host>`, and the address must be https.
+- The token is a custom API token made for the run and deleted after it: `find` and `update` on the types in the manifest, `create` and `delete` on Pros-page, `find` on Author and Category, and `find` under Upload.
+- Each entry in the manifest names one document and, for every field, the value it was approved against (`before`) and the new value (`after`). If the live value is neither, an editor changed it: the run stops and writes nothing. Running it again changes nothing.
+- An entry with `"approval": "held"` is listed and never written. `companyName`, `supportEmail`, `legalEmail`, `hipaaClause`, `accessWording`, slugs and sites cannot be changed.
+- Pictures are named by file name. Upload them to the media library first; each name must match exactly one file.
+- REST has no transaction over several documents. Every write is recorded in the journal before and after it is sent, and the run stops at the first failure. Fix the cause and run `apply` again with a new journal. To undo, roll back the journals, newest first.
+- A rollback restores only what the run wrote, and only if nobody edited it since; it reports the rest. It deletes the entries the run created. Strapi keeps the same document IDs, but a restored entry has a new "updated" time.
+- The schema is separate. Leave the three optional fields and the campaign values in place after a content rollback: on the next start Strapi drops the column of a text field that left the schema (`pricingMessage`), with its content.
+
+The format is described at the top of the script, and `tests/migrate-pros-content.test.js` shows every case with made-up content.
 
 ### API token for the site
 

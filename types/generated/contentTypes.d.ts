@@ -1010,6 +1010,7 @@ export interface ApiProsHomeProsHome extends Struct.SingleTypeSchema {
       Schema.Attribute.Required;
     stepsLink: Schema.Attribute.Component<'pros.link', false> &
       Schema.Attribute.Required;
+    story: Schema.Attribute.Component<'pros.page-section', true>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1118,6 +1119,7 @@ export interface ApiProsHowYourClientsConnectProsHowYourClientsConnect
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'pros.seo', false> &
       Schema.Attribute.Required;
+    sharingChoice: Schema.Attribute.Component<'pros.page-section', false>;
     staysWithYou: Schema.Attribute.Component<'pros.page-section', false>;
     steps: Schema.Attribute.Component<'pros.step-list', false> &
       Schema.Attribute.Required;
@@ -1274,6 +1276,7 @@ export interface ApiProsSiteProsSite extends Struct.SingleTypeSchema {
       Schema.Attribute.Required;
     organizationContactType: Schema.Attribute.String &
       Schema.Attribute.Required;
+    pricingMessage: Schema.Attribute.Text;
     professionals: Schema.Attribute.Component<'pros.link', true> &
       Schema.Attribute.Required;
     professionalsLabel: Schema.Attribute.String & Schema.Attribute.Required;
