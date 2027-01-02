@@ -257,7 +257,7 @@ node scripts/migrate-pros-content.js rollback --url <strapi> --journal <file> --
 - Pictures are named by file name. Upload them to the media library first; each name must match exactly one file.
 - REST has no transaction over several documents. Every write is recorded in the journal before and after it is sent, and the run stops at the first failure. Fix the cause and run `apply` again with a new journal. To undo, roll back the journals, newest first.
 - A rollback restores only what the run wrote, and only if nobody edited it since; it reports the rest. It deletes the entries the run created. Strapi keeps the same document IDs, but a restored entry has a new "updated" time.
-- The schema is separate. Leave the three optional fields and the campaign values in place after a content rollback: removing a field from the schema makes Strapi drop its column and its content.
+- The schema is separate. Leave the three optional fields and the campaign values in place after a content rollback: on the next start Strapi drops the column of a text field that left the schema (`pricingMessage`), with its content.
 
 The format is described at the top of the script, and `tests/migrate-pros-content.test.js` shows every case with made-up content.
 
