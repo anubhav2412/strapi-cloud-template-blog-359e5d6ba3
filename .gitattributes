@@ -1,0 +1,2 @@
+# The pros seed checks these files against data/pros/manifest.json, so Git must not change their line endings.
+data/pros/uploads/* -text
